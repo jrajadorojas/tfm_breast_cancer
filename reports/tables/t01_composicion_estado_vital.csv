@@ -1,0 +1,5 @@
+estado_vital,<= 60 meses,> 60 meses
+Desconocido,0,1
+Died of Disease,325,297
+Died of Other Causes,87,393
+Living,60,741

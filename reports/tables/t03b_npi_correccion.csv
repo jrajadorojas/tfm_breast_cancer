@@ -1,0 +1,7 @@
+concepto,valor
+Pacientes de la cohorte,1843.0
+Con los tres componentes del NPI,1758.0
+NPI del fichero presente con algún componente ausente,85.0
+"Coincidencia del fichero con 0,002 x tamaño_mm (%)",99.9
+"Coincidencia del fichero con 0,02 x tamaño_mm (%)",0.0
+Diferencia media (corregido - fichero),0.472

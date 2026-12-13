@@ -1,0 +1,17 @@
+,pct_ausente
+ganglios_positivos,0.0
+receptor_progesterona,0.0
+receptor_estrogeno,0.0
+edad,0.0
+menopausia,0.0
+intclust,0.0
+her2_estado,0.0
+her2_snp6,0.22
+pam50,0.33
+subtipo_histologico,0.71
+tamano_tumor_mm,0.98
+n_mutaciones,2.28
+celularidad,2.88
+grado_histologico,3.69
+npi,4.61
+clasif_3genes,10.91

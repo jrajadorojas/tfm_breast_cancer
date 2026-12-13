@@ -1,0 +1,186 @@
+{
+ "NPI | LR": {},
+ "C-NPI | LR": {
+  "C": 0.11400863701127326,
+  "l1_ratio": 1
+ },
+ "C-NPI | RF": {
+  "class_weight": null,
+  "max_depth": 6,
+  "max_features": "sqrt",
+  "min_samples_leaf": 19
+ },
+ "C-NPI | XGB": {
+  "colsample_bytree": 0.8058265802441404,
+  "learning_rate": 0.010213944061855218,
+  "max_depth": 2,
+  "min_child_weight": 17,
+  "n_estimators": 574,
+  "reg_lambda": 2.5579488960947363,
+  "subsample": 0.6557975442608167
+ },
+ "C-NPI | MLP": {
+  "alpha": 1.3921548533046495,
+  "hidden_layer_sizes": [
+   16
+  ],
+  "learning_rate_init": 0.008521393381383607
+ },
+ "C-NPI+Firmas | LR": {
+  "C": 0.11400863701127326,
+  "l1_ratio": 1
+ },
+ "C-NPI+Firmas | RF": {
+  "class_weight": null,
+  "max_depth": 8,
+  "max_features": "sqrt",
+  "min_samples_leaf": 43
+ },
+ "C-NPI+Firmas | XGB": {
+  "colsample_bytree": 0.6590017374859319,
+  "learning_rate": 0.013905315749737282,
+  "max_depth": 2,
+  "min_child_weight": 13,
+  "n_estimators": 332,
+  "reg_lambda": 0.5027022362089214,
+  "subsample": 0.6658623412571767
+ },
+ "C-NPI+Firmas | MLP": {
+  "alpha": 0.00011649969967638916,
+  "hidden_layer_sizes": [
+   8
+  ],
+  "learning_rate_init": 0.00853618986286683
+ },
+ "C-NPI+Expr | LR": {
+  "C": 0.02161894240657444,
+  "l1_ratio": 1
+ },
+ "C-NPI+Expr | RF": {
+  "class_weight": null,
+  "max_depth": 8,
+  "max_features": 0.5,
+  "min_samples_leaf": 44
+ },
+ "C-NPI+Expr | XGB": {
+  "colsample_bytree": 0.7962072844310213,
+  "learning_rate": 0.011492999300221412,
+  "max_depth": 4,
+  "min_child_weight": 7,
+  "n_estimators": 120,
+  "reg_lambda": 1.0879584053575837,
+  "subsample": 0.6053059844639466
+ },
+ "C-NPI+Expr | MLP": {
+  "alpha": 7.072114131472227,
+  "hidden_layer_sizes": [
+   16,
+   8
+  ],
+  "learning_rate_init": 0.007535384509295544
+ },
+ "C-NPI+Mut | LR": {
+  "C": 0.06338653441536259,
+  "l1_ratio": 1
+ },
+ "C-NPI+Mut | RF": {
+  "class_weight": "balanced_subsample",
+  "max_depth": 6,
+  "max_features": "sqrt",
+  "min_samples_leaf": 18
+ },
+ "C-NPI+Mut | XGB": {
+  "colsample_bytree": 0.6258911479126821,
+  "learning_rate": 0.04435424810484039,
+  "max_depth": 2,
+  "min_child_weight": 5,
+  "n_estimators": 212,
+  "reg_lambda": 19.76199495033642,
+  "subsample": 0.706712405710114
+ },
+ "C-NPI+Mut | MLP": {
+  "alpha": 1.3921548533046495,
+  "hidden_layer_sizes": [
+   16
+  ],
+  "learning_rate_init": 0.008521393381383607
+ },
+ "C-NPI+Gen | LR": {
+  "C": 0.02161894240657444,
+  "l1_ratio": 1
+ },
+ "C-NPI+Gen | RF": {
+  "class_weight": null,
+  "max_depth": 8,
+  "max_features": 0.5,
+  "min_samples_leaf": 44
+ },
+ "C-NPI+Gen | XGB": {
+  "colsample_bytree": 0.7962072844310213,
+  "learning_rate": 0.011492999300221412,
+  "max_depth": 4,
+  "min_child_weight": 7,
+  "n_estimators": 120,
+  "reg_lambda": 1.0879584053575837,
+  "subsample": 0.6053059844639466
+ },
+ "C-NPI+Gen | MLP": {
+  "alpha": 0.019069966103000432,
+  "hidden_layer_sizes": [
+   32
+  ],
+  "learning_rate_init": 0.0005820013372709853
+ },
+ "C-NPI+Clin | LR": {
+  "C": 0.11400863701127326,
+  "l1_ratio": 1
+ },
+ "C-NPI+Clin | RF": {
+  "class_weight": null,
+  "max_depth": 3,
+  "max_features": 0.3,
+  "min_samples_leaf": 46
+ },
+ "C-NPI+Clin | XGB": {
+  "colsample_bytree": 0.6590017374859319,
+  "learning_rate": 0.013905315749737282,
+  "max_depth": 2,
+  "min_child_weight": 13,
+  "n_estimators": 332,
+  "reg_lambda": 0.5027022362089214,
+  "subsample": 0.6658623412571767
+ },
+ "C-NPI+Clin | MLP": {
+  "alpha": 1.3921548533046495,
+  "hidden_layer_sizes": [
+   16
+  ],
+  "learning_rate_init": 0.008521393381383607
+ },
+ "C-NPI+Clin+Gen | LR": {
+  "C": 0.06338653441536259,
+  "l1_ratio": 1
+ },
+ "C-NPI+Clin+Gen | RF": {
+  "class_weight": null,
+  "max_depth": 8,
+  "max_features": 0.5,
+  "min_samples_leaf": 44
+ },
+ "C-NPI+Clin+Gen | XGB": {
+  "colsample_bytree": 0.7962072844310213,
+  "learning_rate": 0.011492999300221412,
+  "max_depth": 4,
+  "min_child_weight": 7,
+  "n_estimators": 120,
+  "reg_lambda": 1.0879584053575837,
+  "subsample": 0.6053059844639466
+ },
+ "C-NPI+Clin+Gen | MLP": {
+  "alpha": 7.045683638454494,
+  "hidden_layer_sizes": [
+   16
+  ],
+  "learning_rate_init": 0.00079342935945906
+ }
+}

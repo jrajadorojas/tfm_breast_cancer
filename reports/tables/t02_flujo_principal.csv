@@ -1,0 +1,7 @@
+paso,n
+Registros en el fichero,1904
+Con tiempo y causa de muerte conocidos,1903
+Excluidas: vivas con seguimiento < 60 meses,60
+Cohorte analítica,1843
+  Eventos (muerte por cáncer <= 5 años),325
+  No eventos,1518

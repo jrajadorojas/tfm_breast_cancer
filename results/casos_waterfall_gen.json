@@ -1,0 +1,49 @@
+{
+ "alto": {
+  "p": 0.5155553817749023,
+  "y": 0,
+  "celularidad": "Moderate",
+  "clasif_3genes": "ER-/HER2-",
+  "edad": 31.71,
+  "ganglios_positivos": 14.0,
+  "grado_histologico": 3.0,
+  "her2_estado": "Negative",
+  "her2_snp6": "Neutral",
+  "intclust": "10",
+  "menopausia": "Pre",
+  "n_mutaciones": 5.0,
+  "npi": 7.98,
+  "pam50": "Basal",
+  "receptor_estrogeno": "Negative",
+  "receptor_progesterona": "Positive",
+  "subtipo_histologico": "Ductal/NST",
+  "tamano_tumor_mm": 99.0,
+  "mutaciones": [
+   "TP53",
+   "UTRN"
+  ]
+ },
+ "mediano": {
+  "p": 0.13641288876533508,
+  "y": 0,
+  "celularidad": "Low",
+  "clasif_3genes": "ER+/HER2- Low Prolif",
+  "edad": 81.9,
+  "ganglios_positivos": 10.0,
+  "grado_histologico": 2.0,
+  "her2_estado": "Negative",
+  "her2_snp6": "Neutral",
+  "intclust": "4ER+",
+  "menopausia": "Post",
+  "n_mutaciones": 2.0,
+  "npi": 5.6,
+  "pam50": "LumA",
+  "receptor_estrogeno": "Positive",
+  "receptor_progesterona": "Positive",
+  "subtipo_histologico": "Ductal/NST",
+  "tamano_tumor_mm": 30.0,
+  "mutaciones": [
+   "GATA3"
+  ]
+ }
+}

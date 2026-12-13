@@ -1,0 +1,23 @@
+=== Paciente A (desenlace real: sin evento a 5 años) ===
+Datos clínicos: tumor 20 mm, 1 ganglio positivo, grado 3; PAM50 LumA, IntClust 7
+NPI: 5,40 (grupo Moderado)
+Probabilidad estimada de muerte por cáncer de mama a 5 años: 8,0 %
+Factores que más modifican el riesgo (SHAP, log-odds):
+  ↓ expresión MAPT: -0,23
+  ↓ expresión BCL2: -0,12
+  ↓ ganglios_positivos: -0,11
+  ↓ tamano_tumor_mm: -0,10
+  ↓ expresión AURKA: -0,06
+  ↑ expresión STAT5A: +0,04
+
+=== Paciente B (desenlace real: muerte por cáncer a 5 años) ===
+Datos clínicos: tumor 20 mm, 2 ganglios positivos, grado 3; PAM50 Basal, IntClust 10
+NPI: 5,40 (grupo Moderado)
+Probabilidad estimada de muerte por cáncer de mama a 5 años: 35,2 %
+Factores que más modifican el riesgo (SHAP, log-odds):
+  ↑ expresión MAPT: +0,28
+  ↑ expresión BCL2: +0,16
+  ↓ tamano_tumor_mm: -0,06
+  ↑ expresión AURKA: +0,06
+  ↑ ganglios_positivos: +0,05
+  ↑ expresión AKR1C1: +0,04

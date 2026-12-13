@@ -1,0 +1,9 @@
+{
+ "C-NPI": "C-NPI | RF",
+ "C-NPI+Firmas": "C-NPI+Firmas | XGB",
+ "C-NPI+Expr": "C-NPI+Expr | RF",
+ "C-NPI+Mut": "C-NPI+Mut | XGB",
+ "C-NPI+Gen": "C-NPI+Gen | RF",
+ "C-NPI+Clin": "C-NPI+Clin | XGB",
+ "C-NPI+Clin+Gen": "C-NPI+Clin+Gen | XGB"
+}

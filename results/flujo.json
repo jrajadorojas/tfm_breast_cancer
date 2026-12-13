@@ -1,0 +1,58 @@
+{
+ "principal": [
+  [
+   "Registros en el fichero",
+   1904
+  ],
+  [
+   "Con tiempo y causa de muerte conocidos",
+   1903
+  ],
+  [
+   "Excluidas: vivas con seguimiento < 60 meses",
+   60
+  ],
+  [
+   "Cohorte anal\u00edtica",
+   1843
+  ],
+  [
+   "  Eventos (muerte por c\u00e1ncer <= 5 a\u00f1os)",
+   325
+  ],
+  [
+   "  No eventos",
+   1518
+  ]
+ ],
+ "sensibilidad": [
+  [
+   "Registros en el fichero",
+   1904
+  ],
+  [
+   "Con tiempo y causa de muerte conocidos",
+   1903
+  ],
+  [
+   "Excluidas: vivas con seguimiento < 60 meses",
+   60
+  ],
+  [
+   "Excluidas: muerte por otras causas <= 60 meses",
+   87
+  ],
+  [
+   "Cohorte anal\u00edtica",
+   1756
+  ],
+  [
+   "  Eventos (muerte por c\u00e1ncer <= 5 a\u00f1os)",
+   325
+  ],
+  [
+   "  No eventos",
+   1431
+  ]
+ ]
+}

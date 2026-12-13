@@ -1,0 +1,6 @@
+variable,coef,OR
+Ganglios positivos,0.4803,1.6165
+Grado histológico,0.4032,1.4966
+Tamaño tumoral,0.2352,1.2652
+Grado histológico (ausente),-0.0579,0.9438
+Tamaño tumoral (ausente),0.0,1.0

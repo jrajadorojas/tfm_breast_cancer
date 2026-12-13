@@ -4,3 +4,11 @@ __pycache__/
 data/raw/
 data/processed/
 models/
+
+# Herramientas del editor, ajenas al TFM
+.github/modernize/
+
+
+results/*.pkl
+results/*.joblib
+results/*.npy
